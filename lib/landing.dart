@@ -1,0 +1,33 @@
+import 'package:flutter/material.dart';
+
+class Landingpage extends StatelessWidget {
+
+final String username;
+final String password;
+  const Landingpage({super.key, required this.username, required this.password});
+
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Bayona_Activity 2'),
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text("Username: $username", style: const TextStyle(fontSize: 30)),
+            SizedBox(height: 30),
+            Text("Password: $password", style: const TextStyle(fontSize: 30)),
+            SizedBox(height: 30),
+            ElevatedButton(onPressed: () => Navigator.pop(context),
+             child: Text('Back to Login'
+             ),
+             ),
+          ],
+        ),
+      ),
+    );
+  }
+}
